@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Balkan Youth Activism</title>
+    <meta name="description"
+        content="Explore our portfolio of Erasmus+, US Funded, and Local Initiative projects empowering youth.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- PIC & OID Badges -->
+    <div class="org-badges">
+        <div class="badge-sticker badge-pic">
+            <span class="badge-label">PIC Number</span>
+            <span class="badge-value">905466192</span>
+        </div>
+        <div class="badge-sticker badge-oid">
+            <span class="badge-label">OID</span>
+            <span class="badge-value">E10021110</span>
+        </div>
+    </div>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3>We value your privacy</h3>
+                <p>We use cookies to enhance your browsing experience. By clicking "Accept All", you consent to our use of cookies. <a href="privacy-policy.html">Learn more</a></p>
+            </div>
+            <div class="cookie-buttons">
+                <button id="cookie-accept" class="btn btn-primary cookie-accept">Accept All</button>
+                <button id="cookie-decline" class="btn btn-outline cookie-decline">Decline</button>
+            </div>
+        </div>
+    </div>
+
+    <header id="main-header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="assets/images/image.png" alt="Balkan Youth Activism Logo" class="logo-img">
+                    <span class="logo-slogan">Building global Citizens from Local Communities</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="erasmus-esc.html">Erasmus + & ESC</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="hamburger" aria-label="Toggle navigation">
+                    <span>☰</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header section bg-off-white">
+            <div class="container">
+                <h1 class="fade-in">Our Projects</h1>
+                <p class="fade-in">Driving change through international cooperation and local action.</p>
+            </div>
+        </section>
+
+        <!-- Projects Filter & Grid -->
+        <section class="section">
+            <div class="container">
+                <!-- Filter Buttons -->
+                <div class="filter-container fade-in">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="erasmus">Erasmus+</button>
+                    <button class="filter-btn" data-filter="kosovo-funded">Kosovo Funded</button>
+                    <button class="filter-btn" data-filter="irex">IREX</button>
+                    <button class="filter-btn" data-filter="local">Local Initiatives</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-container">
+
+                    <!-- Erasmus Project 1: PlaNET -->
+                    <article class="project-card fade-in" data-category="erasmus">
+                        <div class="project-content">
+                            <span class="badge erasmus">Erasmus+</span>
+                            <h3>PlaNET Social Enterprise 4.0</h3>
+                            <p class="project-meta">Budget: €263,037 | Project ID: 101182695</p>
+                            <p>Supporting sustainable socio-economic development and reducing youth unemployment in
+                                Europe through social entrepreneurship, digital tools, and mentorship. Involves partners
+                                from six EU nations plus Albania, Kosovo, and Montenegro.</p>
+                            <button class="btn-text" data-modal="modal-planet">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- Erasmus Project 2: Toy Story -->
+                    <article class="project-card fade-in" data-category="erasmus">
+                        <div class="project-content">
+                            <span class="badge erasmus">Erasmus+</span>
+                            <h3>Toy Story</h3>
+                            <p class="project-meta">Budget: €27,055 | Project ID: 2025-1-IT03-KA153-YOU-000302023</p>
+                            <p>Training 21 youth workers from seven European countries in gamification methods to engage
+                                minors at risk of social exclusion. Includes co-design, practical learning, and local
+                                educational activities.</p>
+                            <button class="btn-text" data-modal="modal-toystory">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- US Funded Project 1: Cultural Dialogue -->
+                    <article class="project-card fade-in" data-category="kosovo-funded">
+                        <div class="project-content">
+                            <span class="badge kosovo-funded">Kosovo Government Fund</span>
+                            <h3>Cultural Dialogue of Youth</h3>
+                            <p class="project-meta">Kosovo - Albania</p>
+                            <p>Fostering understanding and cooperation between youth from Kosovo and Albania.</p>
+                            <button class="btn-text" data-modal="modal-dialogue">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- US Funded Project 2: Diaspora Camp -->
+                    <article class="project-card fade-in" data-category="kosovo-funded">
+                        <div class="project-content">
+                            <span class="badge kosovo-funded">Kosovo Government Fund</span>
+                            <h3>Albanian Diaspora Youth Camp</h3>
+                            <p class="project-meta">Summer Camp</p>
+                            <p>Connecting young diaspora members with their roots and local peers.</p>
+                            <button class="btn-text" data-modal="modal-diaspora">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- US Funded Project 3: CEE Program -->
+                    <article class="project-card fade-in" data-category="irex">
+                        <div class="project-content">
+                            <span class="badge irex">IREX PROGRAM</span>
+                            <h3>Community Engagement Exchange</h3>
+                            <p class="project-meta">Exchange Program</p>
+                            <p>CEE - Reviewed applications, gave feedback, and selected participants for the program.
+                            </p>
+                            <button class="btn-text" data-modal="modal-cee">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- US Funded Project 4: CSP -->
+                    <article class="project-card fade-in" data-category="irex">
+                        <div class="project-content">
+                            <span class="badge irex">IREX PROGRAM</span>
+                            <h3>Community Solutions Program</h3>
+                            <p class="project-meta">Professional Development</p>
+                            <p>CSP - Reviewed applications, gave feedback, and selected participants for the program.
+                            </p>
+                            <button class="btn-text" data-modal="modal-csp">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- Erasmus Project: Be the Change -->
+                    <article class="project-card fade-in" data-category="erasmus">
+                        <div class="project-content">
+                            <span class="badge erasmus">Erasmus+</span>
+                            <h3>Be the Change: Youth Exchange for Young Entrepreneurs</h3>
+                            <p class="project-meta">Budget: €24,246 | Project ID: KA105-4D8372D1</p>
+                            <p>Empowering 40 young Roma and non-Roma participants from rural areas to develop
+                                entrepreneurship skills through intercultural learning in Veliko Tarnovo, Bulgaria.</p>
+                            <button class="btn-text" data-modal="modal-bethechange">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- Erasmus Project: Pont Up! -->
+                    <article class="project-card fade-in" data-category="erasmus">
+                        <div class="project-content">
+                            <span class="badge erasmus">Erasmus+</span>
+                            <h3>Pont Up!</h3>
+                            <p class="project-meta">Budget: €26,797 | Project ID: 2022-3-ES02-KA152-YOU-000096187</p>
+                            <p>An Erasmus+ youth exchange empowering disadvantaged young people to explore social
+                                entrepreneurship through experiential learning, youth-led initiatives, and video
+                                tutorials.</p>
+                            <button class="btn-text" data-modal="modal-pontup">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- Erasmus Project: HateBusters! -->
+                    <article class="project-card fade-in" data-category="erasmus">
+                        <div class="project-content">
+                            <span class="badge erasmus">Erasmus+</span>
+                            <h3>HateBusters! Empowering Youth Workers to Combat Hate Speech</h3>
+                            <p class="project-meta">Budget: €85,501 | Project ID: 2023-1-NL02-KA153-YOU-000124636</p>
+                            <p>A pan-European initiative strengthening youth workers' capacities to identify and counter
+                                online hate speech across 19 countries.</p>
+                            <button class="btn-text" data-modal="modal-hatebusters">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- Erasmus Project: SETYN -->
+                    <article class="project-card fade-in" data-category="erasmus">
+                        <div class="project-content">
+                            <span class="badge erasmus">Erasmus+</span>
+                            <h3>SETYN: Socially Empowered and Transparent Youth Network</h3>
+                            <p class="project-meta">Budget: €64,081 | Project ID: 608478</p>
+                            <p>Enhancing governance and internationalization of youth NGOs across the Western Balkans
+                                and EU, fostering transparent and effective management. The project strengthens
+                                leadership and cooperation among NGOs in Bosnia and Herzegovina, Kosovo, Albania, and
+                                Serbia.</p>
+                            <button class="btn-text" data-modal="modal-setyn">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                    <!-- Kosovo Government Fund Project: Beyond Time -->
+                    <article class="project-card fade-in" data-category="kosovo-funded">
+                        <div class="project-content">
+                            <span class="badge kosovo-funded">Kosovo Government Fund</span>
+                            <h3>Beyond Time – Culturalism and Albanian Heritage</h3>
+                            <p class="project-meta">Kosovo - Albania Cross-border Initiative</p>
+                            <p>Preserving and promoting Albanian cultural heritage through youth engagement,
+                                cross-border collaboration, and innovative cultural activities. This initiative
+                                strengthens cultural identity and fosters regional cooperation between Kosovo and
+                                Albania.</p>
+                            <button class="btn-text" data-modal="modal-beyondtime">View Details &rarr;</button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Balkan Youth Activism</h3>
+                <p>Korca, Albania</p>
+                <p>Founded 2018</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-of-use.html">Terms of Use</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2026 Balkan Youth Activism. All rights reserved.</p>
+            <div class="social-links footer-social">
+                <a href="https://www.facebook.com/bya.ngo.al" target="_blank" aria-label="Facebook"><img src="assets/images/icons/facebook.svg" alt="Facebook"></a>
+                <a href="https://www.instagram.com/balkan_youth_activism" target="_blank" aria-label="Instagram"><img src="assets/images/icons/instagram.svg" alt="Instagram"></a>
+                <a href="https://al.linkedin.com/in/balkan-youth-activism-747933168" target="_blank" aria-label="LinkedIn"><img src="assets/images/icons/linkedin.svg" alt="LinkedIn"></a>
+                <a href="https://www.tiktok.com/@balkan.youth.activism" target="_blank" aria-label="TikTok"><img src="assets/images/icons/tiktok.svg" alt="TikTok"></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal-planet" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>PlaNET Social Enterprise 4.0</h2>
+
+            <!-- Photo Carousel -->
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-slide active">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.54.jpeg"
+                            alt="PlaNET Project 1">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.54 (1).jpeg"
+                            alt="PlaNET Project 2">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.54 (2).jpeg"
+                            alt="PlaNET Project 3">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.54 (3).jpeg"
+                            alt="PlaNET Project 4">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.54 (4).jpeg"
+                            alt="PlaNET Project 5">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.54 (5).jpeg"
+                            alt="PlaNET Project 6">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.54 (6).jpeg"
+                            alt="PlaNET Project 7">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.55.jpeg"
+                            alt="PlaNET Project 8">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.55 (1).jpeg"
+                            alt="PlaNET Project 9">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/planet/WhatsApp Image 2026-02-17 at 18.18.55 (2).jpeg"
+                            alt="PlaNET Project 10">
+                    </div>
+                </div>
+                <button class="modal-carousel-prev">&#10094;</button>
+                <button class="modal-carousel-next">&#10095;</button>
+                <div class="modal-carousel-dots"></div>
+            </div>
+
+            <p><strong>Overview:</strong> A large-scale initiative to boost social entrepreneurship.</p>
+            <p><strong>Objectives:</strong> Create sustainable youth employment models.</p>
+            <p><strong>Partners:</strong> Organizations from 8 EU and Balkan countries.</p>
+        </div>
+    </div>
+
+    <div id="modal-toystory" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Toy Story - Gamification</h2>
+            <p><strong>Focus:</strong> Non-formal education methodology.</p>
+            <p><strong>Outcome:</strong> 21 certified youth workers skilled in educational game design.</p>
+        </div>
+    </div>
+
+    <div id="modal-dialogue" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Cultural Dialogue Kosovo-Albania</h2>
+
+            <!-- Photo Carousel -->
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-slide active">
+                        <img src="assets/images/culturaldialogue/1ec5c8f7-9449-4bb5-b332-b7b9573bc613.JPG" alt="Cultural Dialogue 1">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/culturaldialogue/8b484aba-b032-4090-ba62-e8985966bbdf.JPG" alt="Cultural Dialogue 2">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/culturaldialogue/IMG_4997.JPG" alt="Cultural Dialogue 3">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/culturaldialogue/IMG_4998.JPG" alt="Cultural Dialogue 4">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/culturaldialogue/IMG_4999.JPG" alt="Cultural Dialogue 5">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/culturaldialogue/IMG_5002.JPG" alt="Cultural Dialogue 6">
+                    </div>
+                </div>
+                <button class="modal-carousel-prev">&#10094;</button>
+                <button class="modal-carousel-next">&#10095;</button>
+                <div class="modal-carousel-dots"></div>
+            </div>
+
+            <p><strong>Goal:</strong> Bridging cultural gaps and fostering regional stability.</p>
+            <p><strong>Activities:</strong> Joint workshops, study visits, and cultural nights.</p>
+        </div>
+    </div>
+
+    <div id="modal-diaspora" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Albanian Diaspora Youth Camp</h2>
+
+            <!-- Photo Carousel -->
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-slide active">
+                        <img src="assets/images/diaspora/2C83ABE5-F264-460B-85F6-F19396EE6D4A.JPG" alt="Diaspora Camp 1">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/diaspora/IMG_7829.JPG" alt="Diaspora Camp 2">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/diaspora/IMG_7839.JPG" alt="Diaspora Camp 3">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/diaspora/IMG_7932.jpg" alt="Diaspora Camp 4">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/diaspora/c454e88f-9e02-4fa3-a54c-b3a0edf542cb.JPG" alt="Diaspora Camp 5">
+                    </div>
+                </div>
+                <button class="modal-carousel-prev">&#10094;</button>
+                <button class="modal-carousel-next">&#10095;</button>
+                <div class="modal-carousel-dots"></div>
+            </div>
+
+            <p><strong>Description:</strong> A summer program reconnecting diaspora youth with their heritage.</p>
+        </div>
+    </div>
+
+    <div id="modal-cee" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Community Engagement Exchange</h2>
+            <p><strong>Details:</strong> A transformative leadership program for civil society innovators.</p>
+        </div>
+    </div>
+
+    <div id="modal-csp" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Community Solutions Program</h2>
+            <p><strong>Impact:</strong> Addressing complex community challenges through global collaboration.</p>
+        </div>
+    </div>
+
+    <div id="modal-fest" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Korca Youth Festival</h2>
+            <p><strong>Event:</strong> Annual celebration of youth culture in Korca.</p>
+        </div>
+    </div>
+
+    <!-- Pont Up! Modal -->
+    <div id="modal-pontup" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Pont Up!</h2>
+
+            <!-- Photo Carousel -->
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-slide active">
+                        <img src="assets/images/pontup/IMG_4633.JPG" alt="Pont Up! 1">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/pontup/IMG_4634.JPG" alt="Pont Up! 2">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/pontup/IMG_4635.JPG" alt="Pont Up! 3">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/pontup/IMG_4636.JPG" alt="Pont Up! 4">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/pontup/IMG_4637.JPG" alt="Pont Up! 5">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/pontup/IMG_4639 2.JPG" alt="Pont Up! 6">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/pontup/IMG_4640.JPG" alt="Pont Up! 7">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/pontup/IMG_4641.JPG" alt="Pont Up! 8">
+                    </div>
+                </div>
+                <button class="modal-carousel-prev">&#10094;</button>
+                <button class="modal-carousel-next">&#10095;</button>
+                <div class="modal-carousel-dots"></div>
+            </div>
+
+            <p><strong>Overview:</strong> An Erasmus+ youth exchange empowering disadvantaged young people to explore social entrepreneurship.</p>
+            <p><strong>Budget:</strong> €26,797 | Project ID: 2022-3-ES02-KA152-YOU-000096187</p>
+        </div>
+    </div>
+
+    <!-- HateBusters! Modal -->
+    <div id="modal-hatebusters" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>HateBusters! Empowering Youth Workers to Combat Hate Speech</h2>
+
+            <!-- Photo Carousel -->
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-slide active">
+                        <img src="assets/images/hatebusters/IMG_4642.JPG" alt="HateBusters! 1">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/hatebusters/IMG_4643.JPG" alt="HateBusters! 2">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/hatebusters/IMG_4644.JPG" alt="HateBusters! 3">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/hatebusters/IMG_4645.JPG" alt="HateBusters! 4">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/hatebusters/IMG_4646.JPG" alt="HateBusters! 5">
+                    </div>
+                </div>
+                <button class="modal-carousel-prev">&#10094;</button>
+                <button class="modal-carousel-next">&#10095;</button>
+                <div class="modal-carousel-dots"></div>
+            </div>
+
+            <p><strong>Overview:</strong> A pan-European initiative strengthening youth workers' capacities to identify and counter online hate speech across 19 countries.</p>
+            <p><strong>Budget:</strong> €85,501 | Project ID: 2023-1-NL02-KA153-YOU-000124636</p>
+        </div>
+    </div>
+
+    <!-- Beyond Time Modal -->
+    <div id="modal-beyondtime" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Beyond Time – Culturalism and Albanian Heritage</h2>
+
+            <!-- Photo Carousel -->
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-slide active">
+                        <img src="assets/images/beyondtime/C03C3E4F-526D-4E1E-A081-DAFF6DBFDD57.JPG" alt="Beyond Time 1">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/beyondtime/C059630C-375E-4CC0-BE70-B060FEE773EB.JPG" alt="Beyond Time 2">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/beyondtime/IMG_3812.JPG" alt="Beyond Time 3">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/beyondtime/IMG_3815.JPG" alt="Beyond Time 4">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/beyondtime/IMG_3825.JPG" alt="Beyond Time 5">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/beyondtime/IMG_3829.JPG" alt="Beyond Time 6">
+                    </div>
+                </div>
+                <button class="modal-carousel-prev">&#10094;</button>
+                <button class="modal-carousel-next">&#10095;</button>
+                <div class="modal-carousel-dots"></div>
+            </div>
+
+            <p><strong>Overview:</strong> Preserving and promoting Albanian cultural heritage through youth engagement, cross-border collaboration, and innovative cultural activities.</p>
+            <p><strong>Focus:</strong> This Kosovo Government Fund initiative strengthens cultural identity and fosters regional cooperation between Kosovo and Albania.</p>
+        </div>
+    </div>
+
+    <!-- Be the Change Modal -->
+    <div id="modal-bethechange" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Be the Change: Youth Exchange for Young Entrepreneurs</h2>
+
+            <!-- Photo Carousel -->
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-slide active">
+                        <img src="assets/images/bethechange/IMG_4621.JPG" alt="Be the Change 1">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/bethechange/IMG_4622.JPG" alt="Be the Change 2">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/bethechange/IMG_4623.JPG" alt="Be the Change 3">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/bethechange/IMG_4624.JPG" alt="Be the Change 4">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/bethechange/IMG_4625.JPG" alt="Be the Change 5">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/bethechange/IMG_4626.JPG" alt="Be the Change 6">
+                    </div>
+                </div>
+                <button class="modal-carousel-prev">&#10094;</button>
+                <button class="modal-carousel-next">&#10095;</button>
+                <div class="modal-carousel-dots"></div>
+            </div>
+
+            <p><strong>Overview:</strong> Empowering 40 young Roma and non-Roma participants from rural areas to develop entrepreneurship skills through intercultural learning in Veliko Tarnovo, Bulgaria.</p>
+            <p><strong>Budget:</strong> €24,246 | Project ID: KA105-4D8372D1</p>
+        </div>
+    </div>
+
+    <!-- SETYN Modal -->
+    <div id="modal-setyn" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>SETYN: Socially Empowered and Transparent Youth Network</h2>
+
+            <!-- Photo Carousel -->
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-slide active">
+                        <img src="assets/images/setyn/IMG_4627.JPG" alt="SETYN 1">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/setyn/IMG_4628.JPG" alt="SETYN 2">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/setyn/IMG_4629.JPG" alt="SETYN 3">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/setyn/IMG_4630 2.JPG" alt="SETYN 4">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/setyn/IMG_4631.JPG" alt="SETYN 5">
+                    </div>
+                    <div class="modal-carousel-slide">
+                        <img src="assets/images/setyn/IMG_4632.JPG" alt="SETYN 6">
+                    </div>
+                </div>
+                <button class="modal-carousel-prev">&#10094;</button>
+                <button class="modal-carousel-next">&#10095;</button>
+                <div class="modal-carousel-dots"></div>
+            </div>
+
+            <p><strong>Overview:</strong> Enhancing governance and internationalization of youth NGOs across the Western Balkans and EU, fostering transparent and effective management.</p>
+            <p><strong>Budget:</strong> €64,081 | Project ID: 608478</p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
